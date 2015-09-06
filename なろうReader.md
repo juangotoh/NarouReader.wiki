@@ -1,4 +1,4 @@
-小説投稿サイト「[小説家になろう](http://syosetu.com/)」に投稿されている小説を「棒読みちゃん」を利用して読み上げる簡易ブラウザです。
+小説投稿サイト「[小説家になろう](http://syosetu.com/)」に投稿されている小説を読み上げる簡易ブラウザです。
 
 
 ![NarouReader Icon](https://github.com/juangotoh/NarouReader/blob/master/icon.png)
