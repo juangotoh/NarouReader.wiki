@@ -4,7 +4,7 @@
 ![NarouReader Icon](https://github.com/juangotoh/NarouReader/blob/master/icon.png)
 
 ## メインウィンドウ
-![Main Window](https://github.com/juangotoh/NarouReader/blob/master/screenshot_1.0.7_mainwindow.jpg)
+![Main Window](https://github.com/juangotoh/NarouReader/blob/master/screenshot1.0.8_mainwindow.jpg)
 
 起動すると自動的に「小説家になろう」に接続するので、読みたい小説のページに移動してください。小説本文ページに移動すると、画面下部のテキストエリアに小説本文が読み込まれ、音声読み上げが可能になります。ウィンドウ上部には、通常のWebブラウザに似た「戻る」「進む」「再読み込み」「ホーム」ボタンがあり、その右にURLボックス、さらにその隣に「読み上げ開始」「読み上げ停止」「設定」ボタンがあります。
 
