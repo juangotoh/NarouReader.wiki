@@ -3,6 +3,9 @@
 
 ![NarouReader Icon](https://github.com/juangotoh/NarouReader/blob/master/icon.png)
 
+## 紹介動画
+[![](http://img.youtube.com/vi/erm25JieoYw&feature=youtu.be/0.jpg)](https://www.youtube.com/watch?v=erm25JieoYw&feature=youtu.be)
+
 ## メインウィンドウ
 ![Main Window](https://github.com/juangotoh/NarouReader/blob/master/screenshot1.0.8_mainwindow.jpg)
 
